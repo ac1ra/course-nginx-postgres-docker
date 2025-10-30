@@ -1,0 +1,8 @@
+Django==5.2.6
+django-filter==25.1
+djangorestframework==3.16.1
+drf-yasg==1.21.10
+setuptools==78.1.0
+requests==2.32.3
+gunicorn==23.0.0
+psycopg==3.2.9
